@@ -1,0 +1,144 @@
+#10|India - Geographical Position and Physical Features|Geography
+M 89|The name India is derived from the river|Indus|Ganga|Yamuna|Brahmaputra
+M 91|The total area of India in square kilometres is|32,87,263|30,17,500|28,97,263|35,87,363
+M 91|The southernmost point of India is|Indira Point|Kanyakumari|Indira Col|Rameshwaram
+M 91|The latitude that passes through the central part of India is|23 and a half degrees North|8 degrees 4 minutes North|37 degrees 6 minutes North|66 and a half degrees North
+M 93|The Greater Himalayas are also called|Himadri|Himachal|Siwalik|Sahyadri
+M 92|The boundary line between India and China is|McMahon Line|Radcliffe Line|Durand Line|Tropic of Cancer
+M 95|The highest peak in South India is|Anaimudi|Mahendragiri|Armaconda|Nanda Devi
+M 96|Lakshadweep islands are|Coral islands|Volcanic islands|River islands|Delta islands
+1 91|Indian Standard Time is based on which longitude?|82 and a half degrees East longitude / 82.30 East
+1 92|What is the boundary line between India and Pakistan called?|Radcliffe Line
+1 92|What is the boundary line between India and Afghanistan called?|Durand Line / Durrand Line
+1 92|What is the other name for the Siwalik range?|The foothills of the Himalayas / foothills
+1 93|Which is the highest mountain peak in the world?|Mount Everest
+1 93|Which is the highest peak in India?|K2 or Godwin Austin / K2
+1 95|What are the Western Ghats called in Karnataka and Maharashtra?|Sahyadri
+1 93|What is Khadar?|Loamy soil formed in recent times / new alluvial soil
+1 91|In which hemispheres does India lie?|Northern and Eastern hemispheres
+1 96|In which island is Indira Point located?|Great Nicobar island / Nicobar
+1 91|What is the length of the coastline of the Indian mainland?|6100 kilometres
+2 93|The Northern plains are called deposited plains. Why?|They were formed by rivers that rise in the Himalayas; The rivers deposited alluvial soil; They lie between the Himalayas and the Peninsular Plateau; They are flat with the least variation in height
+2 92|Write about the Siwalik range.|It is the most recent formation of the Himalayas; It is located in the southern part; It has lesser height, about 600 to 1500 metres; It is called the foothills of the Himalayas; Its narrow valleys are called Dunes, like Dehradun
+2 92|Name the neighbouring countries of India.|Pakistan; Afghanistan; China; Nepal; Bhutan; Myanmar; Bangladesh; Sri Lanka and Maldives
+2 91|Explain the latitudinal and longitudinal position of India.|It extends from 8 degrees 4 minutes to 37 degrees 6 minutes North latitude; It extends from 68 degrees 7 minutes to 97 degrees 25 minutes East longitude; The length from Kanyakumari to Ladakh is 3214 kilometres; The width from East to West is 2933 kilometres; The Tropic of Cancer passes through central India
+2 96|Write a note on the islands of India.|India has 247 islands; 204 islands are in the Bay of Bengal; 43 islands are in the Arabian Sea; Andaman and Nicobar are formed of volcanic rock; Lakshadweep islands are coral islands
+3 93|What are the advantages of the Himalayas?|They protect India from the cold winds of North Asia; They are the birth place of many rivers; They form vast plains; They help to generate hydro electric power; They are home to many plants and animals; They are a treasure house of minerals; They are important for tourism and religious centres
+3 95|Mention the differences between the Western and Eastern Ghats.|Western Ghats are to the west of the Deccan Plateau; Eastern Ghats are to the east of the Deccan Plateau; Western Ghats are high; Eastern Ghats are not very high; Western Ghats are continuous; Eastern Ghats are not continuous and are cut by river valleys; Anaimudi is the highest peak of the Western Ghats; Armaconda is the highest peak of the Eastern Ghats
+3 94|Explain the extent and importance of the Peninsular Plateau.|It is the largest physical division of India; It is the most ancient part of Gondwana land; It stretches from the Aravalli mountains to Kanyakumari; It extends from the Western Ghats to the Rajmahal hills; Its area is about 16 lakh square kilometres; It is triangular in shape; It is rich in minerals; Its waterfalls are suited for hydro electricity
+3 92|Explain the three ranges of the Himalayas.|Siwalik range is the foothills; Siwalik is 600 to 1500 metres high; Himachal is the middle Himalaya between Siwalik and Greater Himalayas; Himachal has hill stations like Shimla, Mussoorie, Nainital and Darjeeling; Greater Himalayas or Himadri has the highest peaks; Himadri is always covered with snow; Mount Everest is in the Greater Himalayas
+4 95|Explain the coastal plains of India.|The narrow plain along the coast is called the coastal plain; The coastline starts from Kutch in Gujarat and extends to the Gangetic basin; It is divided into the West coast and the East coast; The West coast is between the Arabian Sea and the Western Ghats; The West coast has Malabar, Canara, Konkan and Gujarat coasts; Mumbai, Marmagoa, Cochin, Kandla and Mangaluru are the ports of the West coast; The East coast is between the Bay of Bengal and the Eastern Ghats; The East coast is wide and flat with deltas; Mahanadi, Godavari, Krishna and Cauvery form the deltas; Chilka and Pulicat are its lagoon lakes; The East coast is divided into Utkal and Coromandel coasts
+4 93|Explain the Northern Great Plain.|It is also called the Sutlej Ganga plain; It lies between the Himalayas and the Peninsular Plateau; It stretches from the Indus plains to the Brahmaputra valley; It is about 2400 kilometres long; It is 70 to 500 kilometres wide; It is completely flat; It is formed by alluvial soil brought by rivers; Rocks deposited at the foothills are called Babar; Old loamy soil is called Bhangar; New loamy soil is called Khadar
+5 93|Explain the advantages of the Himalayan mountains.|They stop the cold winds from North Asia; They are the birth place of many rivers; They form vast plains; They help hydro electric power generation; They are home to many plants and animals; They are a treasure house of minerals; They are important for tourism and religious centres
+#11|India - Seasons|Geography
+M 98|India has which type of climate?|Tropical monsoon|Mediterranean|Desert|Polar
+M 98|The hottest place in India is|Ganganagar|Jaisalmer|Mawsynram|Kutch
+M 100|The place that gets the least rainfall in India is|Ruyli|Ganganagar|Mawsynram|Cherrapunji
+M 100|The place that gets the highest rainfall in India is|Mawsynram|Ruyli|Agumbe|Shimla
+M 99|Summer rain in West Bengal is called|Kala Baisakhi|Andhis|Mango showers|Coffee blossoms
+M 99|Summer rain in Kerala is called|Mango showers|Kala Baisakhi|Andhis|Coffee blossoms
+M 99|What share of annual rainfall does the South-West Monsoon bring?|75%|10%|13%|2%
+M 100|The season of least rainfall in India is|Winter season|Summer season|Retreating monsoon season|South-West Monsoon season
+1 98|From which Arabic word is monsoon derived?|Mausim
+1 99|What is the summer rain of Uttar Pradesh called?|Andhis
+1 99|What is a rain shadow region?|The eastern region of the Western Ghats that gets less rain
+1 98|Which months form the South-West Monsoon season?|June to September
+1 98|Which months form the winter season?|December to February
+1 100|What is the average annual rainfall of India?|118 centimetres
+1 99|Which state does not get much rain in the South-West Monsoon?|Tamil Nadu
+1 99|What percent of annual rainfall comes in the retreating monsoon?|13 percent
+2 98|Which factors influence the climate of India?|Latitude; Height from the sea level; Distance from the sea; Direction of winds; Mountain ranges; Ocean currents
+2 98|Name the four seasons of India with their months.|Summer from March to May; South-West Monsoon from June to September; Retreating Monsoon from October to November; Winter from December to February
+2 101|Indian agriculture is a gamble with the monsoons. Discuss.|Agriculture is the main occupation of Indians; South-West Monsoon controls agriculture; Failure of rain leads to drought; Heavy rain causes floods; Floods destroy life and property
+2 99|Explain the winter season of India.|It is from December to February; North India has very low temperature; Snow falls in Jammu Kashmir, Ladakh and Himachal Pradesh; South India has a pleasant climate; Only 2 percent of annual rainfall is received
+3 98|Explain the summer season of India.|It is from March to May; Sun rays fall vertically on the Northern hemisphere; Temperature is high and days are long; Ganganagar in Rajasthan records 52 degrees; South India is moderate as it is surrounded by sea; Local winds bring rain in April and May; The rain is called Kala Baisakhi, Andhis, Mango showers and Coffee blossoms; Only 10 percent of annual rainfall is received
+3 99|Explain the retreating monsoon season.|It is in October and November; Sun rays fall vertically on the Southern hemisphere; Temperature drops in the Northern hemisphere; A high pressure area is formed over land; South-West monsoon winds start receding; India gets about 13 percent of rainfall; Tropical cyclones occur in the Bay of Bengal; They cause damage along the coast
+3 100|Explain the distribution of rainfall in India.|India is divided into three rainfall regions; Low rainfall region gets less than 50 centimetres; Thar desert, Punjab, Haryana and Kutch get low rainfall; Moderate rainfall region gets 50 to 250 centimetres; Heavy rainfall region gets more than 250 centimetres; Western Ghats, Assam and West Bengal get heavy rainfall; Mawsynram gets the highest rainfall; Ruyli gets the least rainfall
+4 99|Explain the South-West Monsoon season.|It is the rainy season of India; It is from June to September; 75 percent of annual rainfall is received; The winds are humid; It divides into the Arabian Sea branch and the Bay of Bengal branch; The Western Ghats obstruct the Arabian Sea winds; The western side of the Ghats gets heavy rain; The eastern side is a rain shadow region; The Bay of Bengal branch brings rain to the North East and the Northern plains; Rain reduces from North East to North West
+5 98|Describe the main features of the climate of India.|India has a tropical monsoon climate; Winds blow in opposite directions in different seasons; Winds blow from South-West to North-East for half the year; Winds blow from North-East to South-West in the other half; India lies in both tropical and temperate zones; There are four seasons
+#12|India - Soils|Geography
+M 102|The soil deposited by rivers is called|Alluvial soil|Black soil|Red soil|Laterite soil
+M 102|The area of black soil is called|Deccan Trap|Khadar|Thar|Doab
+M 102|Black soil is best suited for growing|Cotton|Tea|Coffee|Dates
+M 103|Laterite soil is found in areas with rainfall of more than|200 cm|50 cm|75 cm|100 cm
+M 103|The soil that is rich in nitrogen and organic matter is|Mountain soil|Desert soil|Laterite soil|Red soil
+M 105|The study of the formation and structure of soil is called|Pedology|Geology|Ecology|Biology
+M 103|Tea and coffee grow well in|Laterite soil|Desert soil|Black soil|Alluvial soil
+1 102|What is black soil also called?|Regur soil / black cotton soil
+1 102|Which soil is most widely spread in India?|Alluvial soil
+1 103|Which soil is suitable for growing ragi and oil seeds?|Red soil
+1 103|Which soil is found in north-west Rajasthan?|Desert soil
+1 103|Which soil is found on the slopes of the Himalayas?|Mountain soil
+1 104|What is soil erosion?|Transportation of surface soil by natural forces / removal of top soil by water and wind
+1 104|What is soil conservation?|Preventing soil erosion and protecting the fertility of soil
+1 102|From which rock is black soil formed?|Igneous rock
+2 102|What are the types of soil found in India?|Alluvial soil; Black soil; Red soil; Laterite soil; Desert soil; Mountain soil
+2 104|What are the reasons for soil erosion?|Deforestation; Over grazing; Unscientific methods of cultivation; Over irrigation; Making bricks, tiles and pots from top soil
+2 103|Write a note on desert soil.|It is found in areas of less rainfall and high temperature; It is red and brown in colour; It cannot retain water; Jowar, sajje and dates are grown; It is found in Rajasthan, Punjab, Haryana and Kutch
+2 103|Write a note on mountain soil.|It has decayed organic matter; It is found on the lower slopes of mountains; It is rich in nitrogen; It is suitable for coffee, tea, spices and fruits
+2 104|What are the effects of soil erosion?|Silt collects in river beds and causes floods; Rivers change their course; Storage capacity of reservoirs and lakes is reduced; Natural springs dry up; Agricultural productivity is reduced
+3 104|What are the methods of soil conservation?|Contour ploughing; Construction of bunds around fields; Terraced farming; Prevention of deforestation; Encouraging afforestation; Control of livestock grazing; Planned use of water; Construction of check dams
+3 102|Explain the characteristics of black soil.|It is also called Regur or black cotton soil; It is formed from the weathering of igneous rock; It contains more clay; It is fertile and can retain water; It has lime and magnesium carbonates; It is suitable for dry farming; It is found in Maharashtra, Gujarat, Madhya Pradesh and North Karnataka; Cotton, jowar, wheat, onion and chilli are grown
+3 103|Explain laterite soil.|It is found in areas with more than 200 centimetres of rainfall; Minerals are washed away by heavy rain; Iron and aluminium oxides remain in the top soil; It looks red in colour; It is less fertile and lacks nitrogen; It is found in the Western Ghats, Vindhyas and Satpuras; It is suitable for coffee, tea and plantation crops
+4 102|How is black soil different from alluvial and red soil?|Black soil is formed from igneous rock; Alluvial soil is deposited by rivers; Red soil is red in colour; Black soil can retain water; Black soil is best for cotton; Alluvial soil grows wheat, paddy, sugarcane and jute; Red soil grows ragi, tobacco and oil seeds; Black soil is found in the Deccan Trap; Alluvial soil is found in Uttar Pradesh, Bihar and Punjab; Red soil covers the largest area of the peninsular plateau
+5 104|What is soil erosion? Explain its causes and effects.|Transportation of surface soil by natural forces is soil erosion; Running water, wind and sea waves cause it; Deforestation and over grazing increase erosion; Silt in river beds causes floods; Storage capacity of reservoirs is reduced; Natural springs dry up; Agricultural productivity falls
+#13|India - Forest Resources|Geography
+M 106|The forests found in Assam and Meghalaya are|Evergreen forests|Desert forests|Mangrove forests|Alpine forests
+M 107|The delta forests of the Ganga are called|Sunderbans|Deccan Trap|Terai|Shola
+M 109|The first national park of India is|Jim Corbett National Park|Kaziranga National Park|Gir National Park|Kanha National Park
+M 110|The first biosphere reserve of India is|Nilgiri|Nanda Devi|Manas|Panna
+M 108|The forest area needed for a good environment is|33%|21%|50%|10%
+M 108|The state with the largest forest area is|Madhya Pradesh|Karnataka|Haryana|Rajasthan
+M 106|The most widely distributed forests in India are|Deciduous monsoon forests|Evergreen forests|Mangrove forests|Alpine forests
+M 109|Gir National Park is in|Gujarat|Assam|Maharashtra|Madhya Pradesh
+1 106|What is natural vegetation?|The total plant life growing naturally in an area
+1 106|What is the total forest area of India?|713789 square kilometres / 7.13 lakh square kilometres
+1 108|What is Karnataka's position in forest area?|Sixth position
+1 109|What is conservation of forests?|Protecting forests from human beings, animals and natural disasters
+1 109|In which state is Jim Corbett National Park?|Uttarakhand
+1 109|In which state is Kaziranga National Park?|Assam
+1 107|Which tree gives the name to the Sunderbans?|Sundari tree
+1 110|How many biosphere reserves have been identified in India?|18
+1 109|Why are wildlife sanctuaries set up?|To protect animals in their natural habitat
+2 106|What are the types of forests in India?|Evergreen forests; Deciduous monsoon forests; Tropical grasslands; Mangrove forests; Desert vegetation; Alpine forests of the Himalayas
+2 109|List the reasons for the destruction of forests.|Expansion of agriculture; Animal grazing; Construction of roads and railways; Irrigation projects; Forest fires; Mining
+2 107|Write a note on mangrove forests.|They are formed due to tides; They are found in deltas, coasts and estuaries; They are in the deltas of Ganga, Mahanadi, Godavari and Krishna; Sundari trees are found in the Ganga delta so they are called Sunderbans
+2 106|Write a note on evergreen forests.|They need more than 250 centimetres of rainfall; They are found below 900 metres; They are found in the Western Ghats, North East and Andaman; The trees are always green
+2 108|Write a note on desert vegetation.|It is found in areas with less than 50 centimetres of rain; It is found in the Thar desert, Punjab, Haryana and Gujarat; Plants have deep roots; It has thorny shrubs
+2 109|Name the main national parks of India.|Kaziranga in Assam; Sunderbans in West Bengal; Hazaribagh in Jharkhand; Gir in Gujarat; Kanha in Madhya Pradesh; Tadoba in Maharashtra; Jim Corbett in Uttarakhand
+3 108|What is the importance of forests?|They give pure air, food and fodder; They bring good rainfall; They control soil erosion; They shelter animals and birds; They give medicinal plants; They attract tourists; They provide employment; They keep ecological balance
+3 109|Give suggestions for the conservation of forests.|Cut dried trees that cause forest fires; Protect trees against diseases; Plant saplings and sow seeds; Prevent illegal cutting of trees; Avoid grazing of domestic animals; Motivate people to plant saplings; Create awareness among people; Implement social forestry projects
+3 106|Explain the characteristics and distribution of deciduous monsoon forests.|They are the most widely distributed forests; They need 75 to 250 centimetres of rainfall; They form 65.5 percent of the forest area; India has a monsoon climate so they are widespread; Trees shed their leaves in the dry winter; They are therefore called deciduous forests
+4 106|Explain any four types of forests in India.|Evergreen forests need more than 250 centimetres of rain; Evergreen forests are in the Western Ghats and North East; Deciduous forests need 75 to 250 centimetres of rain; Deciduous trees shed leaves in winter; Tropical grasslands need 60 to 75 centimetres of rain; Mangrove forests are formed by tides in river deltas; Desert forests need less than 50 centimetres and have thorny shrubs; Alpine forests are in the Himalayas with pointed leaves; Sal, toon and silver spruce grow in alpine forests
+5 108|Why should we protect forests?|They give pure air, food and fodder; They bring good rainfall; They control soil erosion; They shelter animals and birds; They give medicinal plants; They provide employment; They keep ecological balance
+#14|India - Water Resources|Geography
+M 114|The Sorrow of Bengal is the river|Damodar|Kosi|Mahanadi|Ganga
+M 115|The Sorrow of Bihar is the river|Kosi|Damodar|Mahanadi|Sutlej
+M 115|Hirakud project is built across the river|Mahanadi|Krishna|Tungabhadra|Kosi
+M 115|The longest dam in India is|Hirakud|Bhakra|Tungabhadra|Almatti
+M 115|The reservoir of the Bhakra dam is called|Govinda Sagar|Pampa Sagara|Basava Sagara|Lal Bahadur Shastri Sagar
+M 115|The reservoir of the Tungabhadra dam is called|Pampa Sagara|Basava Sagara|Govinda Sagar|Narmada Sagar
+M 114|The first multipurpose river valley project of independent India is|Damodar project|Kosi project|Hirakud project|Bhakra Nangal project
+M 113|The most important type of irrigation in India is|Well irrigation|Canal irrigation|Tank irrigation|Drip irrigation
+1 112|What is irrigation?|Supply of water to agriculture from canals, wells and tanks
+1 115|Which is the highest dam in India?|Tehri dam / Theri dam
+1 115|Which is the biggest irrigation project of Karnataka?|Upper Krishna project
+1 115|In which district is the Tungabhadra dam?|Vijayanagara
+1 117|What is the National Power Grid?|A network that supplies power from surplus states to deficit states
+1 118|What is rain water harvesting?|Collection and storage of rain water
+1 113|What is a flood canal?|A canal that draws water directly from the river without a dam
+1 114|What is a perennial canal?|A canal that supplies water stored in the reservoir of a dam
+1 115|Kosi project is a joint project between which countries?|India and Nepal
+1 118|What is recharging?|Allowing water to percolate through check dams to raise the ground water table
+2 113|What are the types of irrigation?|Well irrigation; Canal irrigation; Tank irrigation; Wells are of two types, open wells and tube wells; Canals are flood canals and perennial canals
+2 117|Name the hydro electric power projects of Karnataka.|Shivanasamudra; Tungabhadra; Jog; Bhadra; Almatti; Kali; Supa; Kadra
+2 117|What is the National Power Grid? Why is it needed?|All states do not have enough power at all times; It supplies excess power from surplus states; Power goes to states with shortage; India generates power from various sources
+2 115|Explain briefly the Tungabhadra project.|It is a joint project of Karnataka and Andhra Pradesh; It is built across the Tungabhadra at Mallapura near Hospet; Its reservoir is called Pampa Sagara; It irrigates 5.5 lakh hectares; It gives hydro electric power
+2 115|Explain briefly the Kosi project.|Kosi was called the Sorrow of Bihar; Its main objective was to prevent floods; It is a joint project of India and Nepal; The dam is at Hanumannagar; Half of the power is supplied to Nepal
+2 118|What are the methods of rain water harvesting?|Collecting rain water from roof tops; Collecting flowing rain water with bunds; Digging ponds in agricultural areas; Building check dams for recharging ground water
+3 114|What are the objectives of multipurpose river valley projects?|Providing irrigation; Producing hydro electric power; Prevention of floods; Water transport; Water for domestic and industrial use; Preventing soil erosion; Developing fisheries; Increasing forest wealth
+3 115|Explain the Upper Krishna project.|It is a major project of Karnataka; It is built across the river Krishna; The dam is near Almatti in Vijayapura district; Its reservoir is called Lal Bahadur Shastri; Another dam is at Narayanapura; Its reservoir is Basava Sagara; It irrigates 6.47 lakh hectares; It gives water to Yadgiri, Vijayapura, Bagalkot, Raichur and Kalaburagi
+3 118|Rain water harvesting is compulsory today. Why?|Water is precious and unevenly distributed; Rainfall is limited to the rainy season; Water shortage is seen in summer; It is a solution to drought; It reduces dependence on public water supply; It increases the ground water table; Neglecting old methods led to water scarcity
+4 114|Explain the Damodar and Bhakra Nangal projects.|Damodar is the first multipurpose project of independent India; Damodar was called the Sorrow of Bengal; It is a joint project of West Bengal and Bihar; Dams are at Tilaiya, Maithan, Konar and Panchet hill; It irrigates 4.5 lakh hectares; Bhakra Nangal is a joint project of Punjab, Haryana and Rajasthan; It is built across the Sutlej river; It irrigates 14.6 lakh hectares; Its reservoir is called Govinda Sagar; Delhi and Himachal Pradesh also benefit
+4 113|Explain the types of irrigation in India.|There are well, canal and tank irrigation; Well irrigation is the most important type; Wells are useful in low rainfall regions; Open wells and tube wells are the two types; Canal irrigation is the second most important; Flood canals draw water directly from rivers; Perennial canals get water from dams; Tank irrigation has been practised since ancient times; Small bunds are built across streams to store water; Tanks are common in Andhra Pradesh, Tamil Nadu, Odisha and Karnataka
+5 114|Explain the objectives of multi-purpose river valley projects.|Providing irrigation facilities; Generation of hydro electric power; Prevention of floods; Providing navigation; Water for domestic use and industries; Preventing soil erosion; Developing fisheries; Enhancing forest wealth

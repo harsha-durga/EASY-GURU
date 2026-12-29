@@ -1,0 +1,105 @@
+#6|Public Administration - An Introduction|Political Science
+M 58|Who is called the Father of Public Administration?|Woodrow Wilson|Alexander Hamilton|Luther Gullick|L D White
+M 58|The word public administration was first used in 1812 by|Alexander Hamilton|Woodrow Wilson|F M Marx|Piffner
+M 62|The members of the UPSC are appointed by|The President of India|The Prime Minister|The Governor|The Home Minister
+M 62|The UPSC is established according to which article of the Constitution?|Article 315|Article 320|Article 356|Article 17
+M 63|KPSC was established on|18 May 1951|26 January 1950|15 August 1947|1 November 1956
+M 64|Which force protects the borders of India with Pakistan and Bangladesh?|Border Security Force|Central Reserve Police Force|Railway Protection Force|Central Industrial Security Force
+M 64|State emergency can be declared under|Article 356|Article 355|Article 315|Article 320
+1 58|From which language is the word administration derived?|Latin
+1 62|Where is the headquarters of the UPSC?|New Delhi
+1 62|What is the term of office of UPSC members?|Six years or 65 years of age, whichever is earlier
+1 61|What is recruitment?|The process of selecting suitable persons for suitable posts
+1 62|What is indirect recruitment also called?|Internal recruitment / promotion
+1 63|Who appoints the members of the KPSC?|The Governor
+1 60|Who gave the word POSDCORB?|Luther Gullick
+1 64|Which force protects railway passengers and property?|Railway Protection Force / RPF
+1 65|Who is the head of the state police department?|Director General and Inspector General of Police / DG and IGP
+1 66|What does FIR stand for?|First Information Report
+2 61|Explain the types of recruitment.|There are direct and indirect recruitment; Direct recruitment selects qualified candidates through competitive examinations; Recruitment of civil servants is an example; Indirect recruitment promotes persons already in service based on qualification and seniority
+2 62|Explain the composition of the UPSC.|It has one chairman and ten members; They are appointed by the President of India; Their term is six years or 65 years of age; The President can remove them for misconduct; Its headquarters is in New Delhi
+2 63|What are the functions of the KPSC?|Recruits gazetted officers through competitive exams and personality tests; Conducts personality tests for certain posts; Conducts departmental exams twice a year; Advises the government on discipline and promotion; Coordinates exams on behalf of the UPSC
+2 64|What are the functions of the CRPF and CISF?|CRPF helps the state police to suppress riots; CRPF does relief work during natural calamities; CISF gives security to large public sector industries; CISF protects airports, harbours and note printing centres
+2 63|Name the important civil services recruited by the UPSC.|Indian Administrative Service; Indian Police Service; Indian Forest Service; Indian Foreign Service; Indian Revenue Service; Indian Audit and Accounts Service
+3 59|Public administration is very essential at present. Discuss.|It is the pillar of the government; A state cannot be imagined without administration; It protects public interest; It maintains law and order; It protects life and property; It implements laws and policies; It gives social security to the poor and weak; It assists the legislature and executive with information
+3 59|Public administration functions from the birth to the death of a person. Justify.|It provides services to people from birth to death; It maintains law and order; It protects life and property; It provides justice; It provides education; It provides employment; It provides the necessities of life; It is responsible for national defence; It brings economic equality
+3 60|How does public administration provide social security?|Welfare of the poor and weak is the responsibility of the state; Women, children, tribals and disabled need support; Pension schemes for widows; Pension schemes for senior citizens; Pension for physically disabled people; Youth fund to overcome unemployment; National Food Security Mission for people below the poverty line
+4 60|Explain the scope of public administration with the word POSDCORB.|Luther Gullick gave the word POSDCORB; Planning means preparing plans for government tasks; Organising means creating departments and distributing work; Staffing means recruitment and training; Directing means issuing orders and directions; Coordinating means removing conflicts between departments; Reporting means giving reports to superiors and the legislature; Budgeting means management of finance and auditing
+4 64|What is the role of the state in maintaining law and order?|Law and order is essential for peace and development; It is in the state list of the seventh schedule; It is the primary responsibility of the state government; The police department is under the Home Minister; The Home Secretary is the administrative head; The DG and IGP is the head of the state police; The Superintendent of Police heads the district police; The sub inspector heads the police station; The Central Government can direct the states
+5 64|What is the role of the Central Government in maintaining law and order?|It protects the nation from external aggression under Article 355; The President can declare state emergency under Article 356; The Home Ministry has armed forces to give security; CRPF helps in controlling riots; Border Security Force protects the borders; Railway Protection Force prevents railway crimes; CISF gives security to industries; It guides the state governments
+#7|Challenges of India and Their Remedies|Political Science
+M 69|Strong attachment to the region in which one lives is called|Regionalism|Communalism|Nationalism|Secularism
+M 70|The literacy rate of India in the 2011 census was|74%|66%|12%|90%
+M 72|The Right to Information Act was implemented in|2005|1988|2009|2013
+M 73|The first woman judge of the Supreme Court of India was|Fathima Beevi|V S Ramadevi|Meira Kumar|Sucheta Kripalani
+M 73|The first woman President of India was|Pratibha Patil|Indira Gandhi|Sarojini Naidu|Meira Kumar
+M 71|Education was made a fundamental right through|Article 21A|Article 17|Article 371 J|Article 356
+M 70|Special recognition to Kalyana Karnataka is given under|Article 371 J|Article 21A|Article 315|Article 17
+M 76|The share of working population in India mentioned as demographic dividend is|62%|50%|74%|26%
+1 68|What is communalism?|Division of the national community on the basis of religion
+1 71|What is corruption?|Doing wrong by bribery or unlawful means / misuse of public power for personal gain
+1 71|Who was the first Lokayukta of Karnataka?|Justice A D Kushal
+1 71|In which year was the National Literacy Mission started?|1988
+1 73|What is the women's helpline number?|1091
+1 74|What are the shelter houses for gender minorities called?|Garima Griha
+1 76|What is poverty?|Inability to get food, clothing, housing and basic necessities
+1 77|What is profiteering?|Earning excess profit at the cost of consumers or the public
+1 77|What is smuggling?|Secretly bringing or sending goods between countries without paying duties
+1 76|What is demographic dividend?|Having more working population in the country
+1 73|Who is the first transgender president of the Karnataka Janapada Academy?|Manjamma Jogati
+2 71|Mention the steps taken to eradicate illiteracy.|National Literacy Mission in 1988; Sarva Shiksha Abhiyan in 2001; Sakshara Bharat programme in 2009; Right to Education Act 2009; Free and compulsory education for children of 6 to 14 years; Education made a fundamental right
+2 71|What are the causes of corruption?|Casteism and nepotism; Lack of strict law; Lack of strict supervision; Selfish nature of man; Political interference; Ineffective anti-corruption agencies
+2 76|List the programmes implemented to eradicate poverty.|Five year plans; Jawahar Rozgar Yojana; Mahatma Gandhi Rural Employment Guarantee Programme; Pradhan Mantri Gramodaya Yojana
+2 77|What do you mean by smuggling? How can it be controlled?|Smuggling is secretly moving goods between countries without paying duty; Encourage import substitution; Proper export import policy; Strict coastal vigilance; Punish economic crimes; Social boycott of smuggled goods
+2 76|What are the reasons for over population in India?|Increasing birth rate; Decreasing death rate; Longer life span; Decrease in infant mortality rate
+2 77|What are the causes of profiteering?|Monopoly of business houses; Spread of multinational companies; Hoarding and black marketing; Unhealthy market practices; Lack of price monitoring
+3 69|What measures can be undertaken to control communalism?|Strengthen secular principles in all fields; Treat all citizens equally; Implement a uniform civil code; Adopt secular principles in education; Enforce an orderly legal system; Develop a strong spirit of nationalism; Create awareness about communal harmony
+3 77|Profiteering results in negative consequences. Justify.|It increases economic crimes; It creates more black money; It encourages unethical business; It leads to rise in prices; It increases inflation; It increases poverty; Income goes to a few wealthy merchants
+3 76|What methods can solve the problems of population explosion?|Literacy; Technical education; Agricultural development; Industrial progress; Increasing exports; Creating employment opportunities in urban and rural areas
+3 72|What measures have been taken to control corruption?|Lokpal at the national level; Lokayukta in the states; Central Vigilance Commission; Prevention of Corruption Act 1988; Right to Information Act 2005; CC cameras in government offices; Schemes like Sakala and Janaspandana; Complaint boxes in offices
+3 69|How is regionalism controlled in India?|The Preamble stresses We the people of India; The Constitution provides single citizenship; The federal system gives opportunity for regional development; States are given autonomy; The central government coordinates the states; A ministry was set up for the North Eastern region; Boards were set up for Malnad, Kalyana Karnataka and coastal areas
+4 73|What measures have been undertaken to eliminate gender discrimination?|Ministry of Women and Child Welfare was started; Reservation for women in government jobs; National and State Women's Commissions were established; Women Development Corporation was set up; Sakhi one stop centres; Protection from Domestic Violence Act 2005; Prevention of sexual harassment at the workplace Act 2013; Fifty percent reservation in local bodies in Karnataka; Helpline number 1091; Nari Shakti Vandana Adhiniyam gives 33 percent reservation in Lok Sabha and Assemblies
+4 74|Who are gender minorities? What initiatives have been taken for them?|Persons whose behaviour differs from the gender they were born with; The Supreme Court gave a landmark judgment in 2014; Transgender Persons Protection of Rights Act 2019; Separating them from their family by force is a punishable offence; SMILE scheme for livelihood and enterprise; National Council for gender minorities; National portal for transgender persons; Garima Griha shelter houses; Karnataka State Policy in 2017; One percent reservation in state government jobs
+4 75|What are the causes of economic inequality and the measures to reduce it?|Benefits of programmes do not reach the poor; High salaries in the private sector; Growth of multinational companies; Profiteering and corruption widen the gap; Planning should be inclusive; Proper rehabilitation of displaced people; Healthy taxation system; Encourage small scale and rural industries; Regulate monopolies of large industries; Land reforms and social security
+5 72|What are the consequences of corruption?|It is illegal, antisocial and immoral; It is an enemy of good administration; It disrupts transparency and accountability; It leads to organised crime; It allows fraud in public services; It weakens the social, economic and political system
+#8|Social Stratification|Sociology
+M 80|Who declared that the whole of mankind is one?|Pampa|Basavanna|Mahatma Gandhi|Ambedkar
+M 80|Who called untouchability a stigma on Hindu society?|Mahatma Gandhi|Jyotiba Phule|Pampa|Vivekananda
+M 81|The practice of untouchability is prohibited by|Article 17|Article 24|Article 45|Article 30
+M 81|The Untouchability Crime Act was implemented in|1955|1976|1989|1950
+M 81|The Untouchability Act was renamed as the Citizens' Rights Protection Act in|1976|1955|1989|2005
+1 79|What is social stratification?|Classifying people as upper class and lower class based on income, education, caste, gender and occupation
+1 80|What is prejudice?|An opinion formed about a person or community before knowing them
+1 81|Which regulation gives state governments special responsibility to eradicate untouchability?|The Regulation of 1989 / 1989 act
+1 81|Which article gives minorities the right to establish educational institutions?|Article 30
+1 81|Which article guarantees free entry to social and religious places?|Article 25
+1 79|Which practice has caused stratification in India for thousands of years?|The caste system
+2 79|How is social stratification created?|On the basis of income; On the basis of education; Caste; Colour; Gender; Occupation; Intelligence
+2 80|What is meant by prejudice? What are its effects?|Prejudice is an opinion formed before knowing a person; It may be positive or negative; It leads to contempt, disrespect and hatred; It creates social inequality and conflicts
+2 80|How does social stratification lead to inequality?|It humiliates people classified as low class; Blacks in America could not attend the schools of whites; Untouchables could not take water from public wells; Children of poor families lack food, school and jobs
+3 80|Untouchability is a social evil. Explain.|It is an inhuman practice; It came from the caste system; Gandhiji called it a stigma on Hindu society; Its victims were denied social and cultural opportunities; They were denied religious opportunities; They were denied education; They were denied political opportunities; It is decreasing as literacy increases
+3 81|What constitutional and legal measures have been taken to eradicate untouchability?|Article 17 prohibits untouchability; The Untouchability Crime Act was implemented in 1955; It was amended as the Citizens' Rights Protection Act in 1976; Practising untouchability is a punishable offence; Universal suffrage and right to equality are given to all citizens; Reservation is given to scheduled castes and tribes; The Regulation of 1989 gives special responsibility to state governments
+4 81|Explain the measures taken to eradicate untouchability in India.|Phule, Vivekananda and Ambedkar worked hard against it; Article 17 prohibits untouchability; The Untouchability Crime Act came in 1955; The Citizens' Rights Protection Act came in 1976; It is a punishable offence; The right to equality is guaranteed; Universal suffrage is given to all citizens; Reservation in education; Reservation in employment; Reservation in politics; The 1989 Regulation gives responsibility to state governments
+5 82|What are your suggestions to stop untouchability?|Spread education and literacy; Strictly punish those who practise untouchability; Create awareness that all human beings are equal; Encourage intercaste marriage and eating together; Give equal entry to temples, wells and public places; Provide reservation and equal opportunities
+#9|Work and Economic Life|Sociology
+M 83|Division of labour leads to|Specialization|Unemployment|Migration|Poverty
+M 84|The Equal Wages Act was enacted in|1976|1955|1986|2005
+M 83|In modern days the class system was created by|Industrialization|Agriculture|Education|Religion
+M 86|Which of these is an unorganised worker?|Push-cart vegetable vendor|Bank employee|Soldier|Government officer
+M 86|Which of these is an organised worker?|Bank employee|Domestic servant|Footpath hawker|Construction worker
+1 83|What is division of labour?|Work done by people according to their interest, ability, age, skill and gender
+1 83|What is specialization?|Achieving expertise, training and skill in a particular field
+1 84|What is paid work?|Work that gives wages, salary or material benefit
+1 84|What is unpaid work?|Activity done for mental satisfaction without material benefit
+1 84|What is labour discrimination?|Inequality in work and wages
+1 85|What is unemployment?|Not getting work in spite of having the age, ability and interest
+1 85|Who are organised workers?|Workers in fields governed by legal rules and regulations
+1 86|Who are unorganised workers?|Workers in areas not governed by specific rules, who earn daily wages
+2 85|What are the reasons for unemployment?|Over population; Mechanization; Too much division of labour; Social inequality; Insufficient capital; Illiteracy
+2 85|What are the effects of unemployment?|Poverty; Ill health; Crimes; Corruption; Family disintegration; Cheating and robbery
+2 87|What are the problems of unorganised workers?|They get only wages without other facilities; They do not get medical help; They have no job security; They have no fixed wages and allowances; They are sometimes harassed by employers
+2 83|How did division of labour create classes?|People work in different fields based on skill; They earn different economic profit; This created economic strata; Industrialization created the class system in modern days
+3 85|What are the measures for the removal of unemployment?|Population control; Encouragement to cottage industries; Agricultural development; Industrial development; Educational reforms; Five year plans; Vocational education; Rural development; Employment guarantee programmes
+3 84|Explain the nature of discrimination in labour.|Inequality in work and wages is labour discrimination; Men are offered better jobs; Women get lesser responsibility and pay; Women are paid less for the same work; It is found more in the unorganised sector; Agriculture has discrimination based on gender, age and ability; The Equal Wages Act was passed in 1976
+4 85|What are the differences between organised and unorganised workers?|Organised workers are governed by rules and regulations; Unorganised workers are not governed by any rules; Organised workers get fixed wages; Unorganised workers earn daily wages; Organised workers get paid leave and pension; Unorganised workers do not get such facilities; Organised workers get medical facility; Unorganised workers get no medical help; Organised workers have fixed hours of work; Unorganised workers have no job security; Bank and government employees are organised workers; Domestic servants and construction workers are unorganised workers
+5 86|What facilities do organised workers enjoy?|Fixed wages; Allowances; Paid leave; Pension; Medical facility; Fixed hours of work; Training
