@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>EASY... GURU</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header id="top"></header>
+<main id="main" tabindex="-1"></main>
+<section id="dock" aria-label="What you said">
+  <div class="dk-head"><span id="dot"></span><span id="status" role="status" aria-live="polite">Getting ready</span>
+    <button id="clear" data-act="clear" data-say="Clear answer|erase answer|clear my answer|start over">Clear answer</button></div>
+  <div class="srcs"><span id="src-tts"></span><span id="src-stt"></span></div><p id="src-why" hidden></p>
+  <div class="dk-row"><textarea id="heard" rows="3" spellcheck="false" autocapitalize="sentences" aria-label="Your words. Tap to correct them."></textarea>
+    <button id="stop" data-act="quiet" data-say="Stop|stop talking|be quiet|quiet|stop speaking"><i></i>Stop</button>
+    <button id="mic" data-act="mic" data-say="Pause listening|stop listening"></button></div>
+  <button id="submit" data-act="submit" data-say="Submit answer|submit|submit my answer|submit the answer|check my answer|finished|done">Submit answer</button>
+</section>
+<div id="sheet" hidden></div>
+<input type="file" id="pick" hidden>
+<script src="bank.js"></script>
+<script src="engine.js"></script>
+<script src="maker.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
