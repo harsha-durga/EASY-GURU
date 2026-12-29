@@ -1,0 +1,4 @@
+*.keystore
+*.env
+android/out/
+test/*.png
